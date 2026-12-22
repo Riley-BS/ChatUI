@@ -2,6 +2,8 @@
 
 ChatUI in Beat Saber. It shows Twitch, YouTube, or TikTok live chat in the game.
 
+Original ChatUI mod by **laynia_x**. This version adds YouTube and TikTok chat support.
+
 ## Do not update this mod
 
 MBF (ModsBeforeFriday) may show an update for ChatUI. **Do not install the update.**
@@ -65,6 +67,7 @@ ChatUI uses a small bridge program on a PC for TikTok:
 
 ## Credits
 
+* **laynia_x** - original ChatUI mod
 * [zoller27osu](https://github.com/zoller27osu), [Sc2ad](https://github.com/Sc2ad) and [jakibaki](https://github.com/jakibaki) - [beatsaber-hook](https://github.com/sc2ad/beatsaber-hook)
 * [raftario](https://github.com/raftario)
 * [Lauriethefish](https://github.com/Lauriethefish), [danrouse](https://github.com/danrouse) and [Bobby Shmurner](https://github.com/BobbyShmurner) for [this template](https://github.com/Lauriethefish/quest-mod-template)
