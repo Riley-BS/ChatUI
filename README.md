@@ -4,10 +4,19 @@ ChatUI in Beat Saber. It shows Twitch, YouTube, or TikTok live chat in the game.
 
 ## Do not update this mod
 
-QuestPatcher may show an update for ChatUI. **Do not install the update.**
-The update replaces this build with the old Twitch-only mod.
-YouTube and TikTok chat will stop working.
+MBF (ModsBeforeFriday) may show an update for ChatUI. **Do not install the update.**
+The update is the old Twitch-only mod. YouTube and TikTok chat will stop working.
 Close the update prompt or skip the update. Keep this version installed.
+
+## Install with MBF (ModsBeforeFriday)
+
+1. Download `ChatUI.qmod` from the [Releases page](https://github.com/Riley-BS/ChatUI/releases).
+2. Open [ModsBeforeFriday (MBF)](https://mbf.bsquest.xyz/) in Chrome or Edge.
+   Connect your Quest with a USB cable and let MBF mod Beat Saber (version `1.40.8_7379`).
+3. Drag `ChatUI.qmod` into the MBF window, or click **Add Files** and select it.
+4. Wait until MBF reports that the install is complete. MBF also installs the needed libraries.
+5. Start Beat Saber and open **Mod Settings → ChatUI**.
+6. Do not delete `/sdcard/ModData/com.beatgames.beatsaber/Mods/ChatUI/cacert.pem`. YouTube needs it for HTTPS.
 
 ## Build
 
