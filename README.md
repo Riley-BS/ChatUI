@@ -2,6 +2,13 @@
 
 ChatUI in Beat Saber. It shows Twitch, YouTube, or TikTok live chat in the game.
 
+## Do not update this mod
+
+QuestPatcher may show an update for ChatUI. **Do not install the update.**
+The update replaces this build with the old Twitch-only mod.
+YouTube and TikTok chat will stop working.
+Close the update prompt or skip the update. Keep this version installed.
+
 ## Build
 
 Run `qpm restore` once (it downloads the dependencies, including libcurl for HTTPS).
