@@ -8,13 +8,7 @@
   "packageId": "com.beatgames.beatsaber",
   "packageVersion": "1.45.3_30054",
   "description": "Shows your Twitch, YouTube, or TikTok Chat Ingame",
-  "dependencies": [
-    {
-      "version": "^0.25.0",
-      "id": "reflectcpp",
-      "downloadIfMissing": "https://github.com/kodenamekrak/reflectcpp-qpm/releases/download/v0.25.0/reflectcpp.qmod"
-    }
-  ],
+  "dependencies": [],
   "modFiles": ["${binary}"],
   "coverImage": "cover.jpg",
   "libraryFiles": [],

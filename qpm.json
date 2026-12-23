@@ -59,6 +59,11 @@
       "additionalData": {}
     },
     {
+      "id": "reflectcpp",
+      "versionRange": "^0.25.0",
+      "additionalData": {}
+    },
+    {
       "id": "libcurl",
       "versionRange": "^8.7.1",
       "additionalData": {}
