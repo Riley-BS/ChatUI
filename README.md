@@ -49,7 +49,8 @@ The mod bundles `cacert.pem` and copies it to the Quest, so HTTPS works on the Q
 ### TikTok (2)
 
 TikTok has no official API for live chat. Its live chat needs a signed WebSocket.
-ChatUI uses a small bridge program on a PC for TikTok:
+ChatUI uses a small bridge program on a PC for TikTok.
+**Detailed guide with pictures:** [TikTok Bridge Tutorial](docs/tiktok-bridge.md)
 
 1. Install Python 3.9 or newer on a PC in the same Wi-Fi network as the Quest.
 2. Install the bridge dependencies:
