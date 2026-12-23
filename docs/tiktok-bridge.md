@@ -140,23 +140,25 @@ Go back to Step 3 and open the folder that contains `bridge`.
 
 ![Start the bridge with your TikTok username and write down the address it prints](images/05-start-bridge.png)
 
-1. Find the TikTok **@name** of the account that is LIVE. Example: `@yourname`.
+1. Find the TikTok **@name** (username) of the account that is LIVE. Example: `@yourname`.
+   Use the @name, not the display name. They can be different. The @name is in the profile link: `tiktok.com/@yourname`.
 2. In the terminal (in the `ChatUI-main` folder), type this command and press **Enter**:
 
    ```
-   python bridge/tiktok_bridge.py --user @streamer_name
+   python bridge/tiktok_bridge.py --user "@streamer_name"
    ```
 
-   Replace `streamer_name` with your TikTok name. For example:
+   Replace `streamer_name` with your TikTok @name. For example:
 
    ```
-   python bridge/tiktok_bridge.py --user @tiktok
+   python bridge/tiktok_bridge.py --user "@tiktok"
    ```
 
+   Keep the quotes. PowerShell treats `@` as a special symbol without them.
 3. Add `--events` at the end if you also want to see gifts, follows, and shares:
 
    ```
-   python bridge/tiktok_bridge.py --user @streamer_name --events
+   python bridge/tiktok_bridge.py --user "@streamer_name" --events
    ```
 
 4. Wait a few seconds. The window shows lines like these:
@@ -269,7 +271,7 @@ Do these short steps for every stream:
 3. Open a terminal in the `ChatUI-main` folder and start the bridge with your @name:
 
    ```
-   python bridge/tiktok_bridge.py --user @streamer_name --events
+   python bridge/tiktok_bridge.py --user "@streamer_name" --events
    ```
 
    Wait for `[bridge] connected to TikTok @...`.
@@ -289,7 +291,9 @@ To see your PC's IP address yourself, open Command Prompt and run `ipconfig`. Lo
 | --- | --- | --- |
 | Quest chat says `TikTok: cannot reach bridge 192.168.x.x:8765. Is tiktok_bridge.py running on your PC?` | The bridge is not running, the address is wrong, the firewall blocks it, or the devices are on different networks. | Keep the bridge window open. Check the address in ChatUI matches the PC window exactly. Allow Python in Windows Firewall (Step 6). Use the same Wi-Fi. Turn off VPN on the PC. |
 | Quest chat says `TikTok: set the bridge address (PC IP:8765) in ChatUI settings` | The TikTok Bridge field is empty. | Type the address from the PC window into **TikTok Bridge (PC IP:8765)** (Step 7). |
+| PC window repeats `[bridge] TikTok connection error: ... The requested user '...' is not capable of going LIVE ...` | The name is wrong, or you used the display name instead of the @name. | Use the exact @name from the profile link (`tiktok.com/@name`). The display name can be different. Example: display name `Wingull`, @name `enchantingrooster`. |
 | PC window repeats `[bridge] TikTok connection error: ... retrying...` | The account is not LIVE, the name is wrong, the stream is private or restricted, or TikTokLive is outdated. | Check that the account is LIVE right now. Use the exact @name. Update the library with `python -m pip install -U TikTokLive` and start the bridge again. Some accounts or regions block third-party tools; try another LIVE account to test. |
+| Terminal says `argument --user: expected one argument` | PowerShell treats the `@` sign as a special symbol, so the name is lost. | Put quotes around the name: `--user "@streamer_name"`. Or leave out the `@`: `--user streamer_name`. |
 | Terminal says `'python' is not recognized...` or opens the Microsoft Store | Python is not installed, or it is not in PATH. | Install Python again and tick **Add python.exe to PATH**. Or type `py` instead of `python`. |
 | Terminal says `'pip' is not recognized...` | pip is not in PATH. | Use `python -m pip install -r bridge/requirements.txt`. |
 | `ModuleNotFoundError: No module named 'TikTokLive'` | The library is not installed for this Python, or you used another Python. | Run `python -m pip install -r bridge/requirements.txt` from the `ChatUI-main` folder. |
