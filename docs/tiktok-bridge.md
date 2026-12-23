@@ -11,7 +11,7 @@ It reads your TikTok LIVE chat and sends it over your Wi-Fi to Beat Saber on the
 - A **Windows 10 or 11 PC** (macOS and Linux also work; the commands are almost the same).
 - **Python 3.9 or newer** on the PC. Step 2 installs it.
 - The **ChatUI files** on the PC (the `ChatUI-main` folder with the `bridge` folder inside). Step 1 gets them.
-- A **Meta Quest** with the ChatUI mod installed (`ChatUI.qmod` version 0.1.0 or newer).
+- A **Meta Quest** with the ChatUI mod installed (`ChatUI.qmod` version 0.2.0 or newer, for Beat Saber `1.45.3_30054`).
 - The **PC and the Quest on the same Wi-Fi network** (your home Wi-Fi).
 - A **TikTok account that is LIVE** right now. The account must be public.
 

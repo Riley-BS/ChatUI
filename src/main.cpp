@@ -1,7 +1,6 @@
 #include "main.hpp"
 
-#include "beatsaber-hook/shared/utils/hooking.hpp"
-#include "beatsaber-hook/shared/utils/il2cpp-utils.hpp"
+#include "beatsaber-hook/shared/hooking.hpp"
 
 #include "custom-types/shared/register.hpp"
 
@@ -262,11 +261,8 @@ MAKE_HOOK_MATCH(SceneManager_Internal_ActiveSceneChanged,
 /// @brief Called at the early stages of game loading
 /// @param info
 /// @return
-MOD_EXPORT_FUNC void setup(CModInfo& info) {
-    info.id = MOD_ID;
-    info.version = VERSION;
-    info.version_long = 0;
-    modInfo.assign(info);
+MOD_EXPORT_FUNC void setup(CModInfo* info) noexcept {
+    *info = modInfo.to_c();
 
     getModConfig().Init(modInfo);
     INFO("Completed setup!");
@@ -275,7 +271,7 @@ MOD_EXPORT_FUNC void setup(CModInfo& info) {
 /// @brief Called later on in the game loading - a good time to install function hooks
 /// @return
 MOD_EXPORT_FUNC void late_load() {
-    il2cpp_functions::Init();
+    i2c::functions::initialize();
     custom_types::Register::AutoRegister();
     BSML::Init();
 

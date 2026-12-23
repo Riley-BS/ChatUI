@@ -22,8 +22,10 @@ string(JSON SHARED_DIR_NAME GET ${PACKAGE_JSON} sharedDir)
 set(EXTERN_DIR ${CMAKE_CURRENT_SOURCE_DIR}/${EXTERN_DIR_NAME})
 set(SHARED_DIR ${CMAKE_CURRENT_SOURCE_DIR}/${SHARED_DIR_NAME})
 
-# TODO: This is empty by the time this is called
-set(COMPILE_ID ${CMAKE_PROJECT_NAME})
+# qpm_defines.cmake already sets COMPILE_ID; keep it when it is defined.
+if(NOT DEFINED COMPILE_ID OR COMPILE_ID STREQUAL "")
+    set(COMPILE_ID ${CMAKE_PROJECT_NAME})
+endif()
 
 # Setup QPM Extern
 # TODO: Setup qpm extern from toolchain

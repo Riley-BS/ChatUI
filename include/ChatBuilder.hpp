@@ -1,4 +1,5 @@
 #pragma once
+#include "main.hpp"
 #include "UnityEngine/GameObject.hpp"
 #include "CustomTypes/ChatHandler.hpp"
 

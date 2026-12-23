@@ -3,6 +3,7 @@
 #include <vector>
 #include <mutex>
 
+#include "main.hpp"
 #include "UnityEngine/MonoBehaviour.hpp"
 #include "UnityEngine/RectTransform.hpp"
 #include "UnityEngine/GameObject.hpp"
@@ -30,6 +31,6 @@ DECLARE_CLASS_CODEGEN(ChatUI, ChatHandler, UnityEngine::MonoBehaviour) {
 
     DECLARE_INSTANCE_METHOD(void, Update);
 
-    DECLARE_OVERRIDE_METHOD(void, Finalize, il2cpp_utils::FindMethod("System", "Object", "Finalize"));
+    DECLARE_OVERRIDE_METHOD_MATCH(void, Finalize, &System::Object::Finalize);
     
 };

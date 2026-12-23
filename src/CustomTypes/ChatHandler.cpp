@@ -2,7 +2,7 @@
 #include <string>
 #include <map>
 
-#include "beatsaber-hook/shared/utils/utils.h"
+#include "beatsaber-hook/shared/utils.hpp"
 
 #include "HMUI/ViewController.hpp"
 #include "HMUI/Touchable.hpp"

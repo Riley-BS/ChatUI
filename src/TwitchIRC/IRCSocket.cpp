@@ -15,6 +15,9 @@
 
 #include <cstring>
 #include <fcntl.h>
+#ifndef _WIN32
+#include <unistd.h>
+#endif
 #include "TwitchIRC/IRCSocket.hpp"
 
 #define MAXDATASIZE 4096
